@@ -96,12 +96,12 @@
         "version": "161.0.4465.0"
     },
     "msedge-canary-win-x86": {
-        "\u6587\u4ef6\u540d": "MicrosoftEdge_X86_162.0.4471.0.exe",
-        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/8ef48177-22bb-4f36-8c9a-1d2980cb373d?P1=1798167311&P2=404&P3=2&P4=TfD8N7A9rNpK8yMc19ckeBmj2eOWJHp7AS9rsNdwMKfYSTECRrHL%2fbpTAnSfc%2fEmPGKQ2WnTb85EKrKyD6RbLg%3d%3d",
-        "\u5b57\u8282\u5927\u5c0f": 248365920,
-        "Sha1": "+lXKZ8o/DgPuO3eyxXXxHnRk/Nc=",
-        "Sha256": "360d165cd0d91c7065238ab2a867f4e3b3f1ef51c0a7c07110d58251d40b0625",
-        "version": "162.0.4471.0"
+        "\u6587\u4ef6\u540d": "MicrosoftEdge_X86_162.0.4473.0.exe",
+        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7cc0d166-ae78-46e8-91d3-84bf20de124b?P1=1798256041&P2=404&P3=2&P4=HXOgMzLHjQHQ9%2fJT%2bHGsPj1lFAQgNuFsWTahjjpEzHGXIFJYlMRv%2fN8E3%2brDMytrXWFf8hhFhSeUS8RiYFXUSw%3d%3d",
+        "\u5b57\u8282\u5927\u5c0f": 248650120,
+        "Sha1": "Hf2DlF6DxIAYGDJrvEmOA3jpjrk=",
+        "Sha256": "b5eca46b5b8c7033f16d2a8ab9ca44ac06e42b75467de95e047cc9301e5f4eb2",
+        "version": "162.0.4473.0"
     },
     "msedge-canary-win-x64": {
         "\u6587\u4ef6\u540d": "MicrosoftEdge_X64_162.0.4473.0.exe",
@@ -112,11 +112,11 @@
         "version": "162.0.4473.0"
     },
     "msedge-canary-win-ARM64": {
-        "\u6587\u4ef6\u540d": "MicrosoftEdge_ARM64_162.0.4471.0.exe",
-        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3d8b05f9-e9bf-413c-bc8b-4111c6840f4a?P1=1798167312&P2=404&P3=2&P4=Y9DBtXrVCHlDrpFTNfcgswyc%2bJFSOHKw3g5C4gDzufBm8dVfyajz4YrUKvh1xZjrG4cV283vRwuo8ePmR8FqVQ%3d%3d",
-        "\u5b57\u8282\u5927\u5c0f": 278871392,
-        "Sha1": "myUEd9KTyFBzKytcylg+6d9x0zg=",
-        "Sha256": "757725c75314344a216bf1ce059ee06824895b1b2d846d841188be9ec9abc888",
-        "version": "162.0.4471.0"
+        "\u6587\u4ef6\u540d": "MicrosoftEdge_ARM64_162.0.4473.0.exe",
+        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/10663b11-3722-4c7b-b003-0efe4598aaf9?P1=1798256041&P2=404&P3=2&P4=CY6Rp1yh9RhrtW8Xb2MH4lwhukJari2nn37dvqXXm3eGGZIDG5aYAGWNHUQLmU%2bbYlvSNmuKuNhsrTwim%2bt5bA%3d%3d",
+        "\u5b57\u8282\u5927\u5c0f": 278529416,
+        "Sha1": "WBhCC6zIvCEehw1RZf3lzI62hNE=",
+        "Sha256": "48aac24a6b21b66df86b928e8205d45d44395ae3b5065ea45e5045afb51542d6",
+        "version": "162.0.4473.0"
     }
 }
